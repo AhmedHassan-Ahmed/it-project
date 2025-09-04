@@ -1,0 +1,329 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* The Start Of The Header  */
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 35px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    gap: 10px;
+}
+
+
+header nav {
+    padding: 15px 25px;
+    background-color: #f4efef38;
+    border-bottom: 1px solid #ccc;
+    box-shadow: 2px 2px 10px 0 #ccccccf2;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    z-index: 100;
+    top: 0;
+    height: 50px;
+}
+
+strong {
+    margin: 0 50px 0 20px;
+}
+
+header nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+    color: rgb(0, 0, 0,0.5);
+    transition: 0.3 ease;
+}
+
+input {
+    display: inline;
+    margin-left: 20px;
+    border: 2px solid black;
+    border-radius: 4px;
+}
+
+input:focus {
+    border-color: #24a8a8;
+    border-width: 3px;
+    outline: none;
+}
+
+.icon {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.icon:hover {
+    cursor: pointer;
+}
+
+/* The End Of The Header */
+
+section {
+    margin: 80px;
+}
+
+.s {
+    color: gray;
+}
+
+/* The Start Of The Table */
+
+table {
+    border-spacing: 32px;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+tr {
+
+    box-shadow: 1px 0px 2px 0px #cfcdcd;
+}
+
+td {
+    padding: 10px;
+}
+
+thead td {
+    font-weight: bold;
+}
+
+.product-img {
+    width: 80px;
+
+}
+
+.product-info div {
+    display: inline;
+    align-self: center;
+}
+
+.image {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.quantity-select {
+    height: 30px;
+    padding: 5px;
+}
+
+::selection {
+    background-color: #24a8a8;
+    color: white;
+}
+
+select:hover {
+    background-color: #24a8a8;
+    color: white;
+    cursor: pointer;
+}
+
+/* The End Of The Table */
+
+/* The Start Of Buttons & Cart */
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.coupon {
+    position: absolute;
+    left: 60px;
+
+}
+
+.coupon input {
+    width: 150px;
+}
+
+
+.actions button,
+.coupon button,
+.coupon input {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f4f1f1;
+}
+
+.actions button:hover {
+    background-color: #24a8a8;
+    cursor: pointer;
+}
+
+.bottons {
+    margin-left: 20px;
+    display: inline;
+    gap: 30px;
+}
+
+.coupon button {
+    background-color: red;
+    color: white;
+
+    border: none;
+    cursor: pointer;
+}
+
+.bot {
+    margin-left: 130px;
+    height: 50px;
+    font-size: larger;
+}
+
+.coupon input:focus {
+    border-color: #24a8a8;
+    border-width: 3px;
+    outline: none;
+}
+
+.cart-total {
+    display: none;
+    transition: 0.5s ease;
+    border: 1px solid black;
+    position: absolute;
+    right: 58px;
+    margin-top: 50px;
+    width: 250px;
+    padding: 15px;
+}
+
+.cart-total span {
+    position: absolute;
+    right: 15px;
+}
+
+.cart-total p {
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.total {
+    font-weight: bold;
+}
+
+h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+button.checkout-btn {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* The End Of Buttons & Cart */
+
+/* The Start Of The Footer */
+
+footer {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-around;
+    padding: 30px;
+    background-color: black;
+    color: white;
+    margin-top: 400px;
+}
+
+
+footer a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    font-size: small;
+    margin: 5px 0;
+}
+
+footer a:hover {
+    color: #24a8a8;
+}
+
+footer p {
+    font-size: 8px;
+    margin: 19px 0;
+}
+
+footer input {
+    width: 106px;
+    border: 1px solid white;
+    outline: none;
+    background-color: #adadad;
+    padding: 2px 3px;
+    margin-left: -2px;
+    border-radius: 3px;
+}
+
+footer div {
+    margin: 10px;
+}
+
+.footer-section {
+    align-items: center;
+}
+
+.sub-section {
+    display: flex;
+    flex-direction: row;
+}
+
+.offer {
+    margin-left: 25px;
+}
+
+.QR-Code {
+    width: 90px;
+    height: 70px;
+}
+
+.apps {
+    display: block;
+    width: 100px;
+    height: 30px;
+    margin-bottom: 5px;
+}
+
+.icons:hover,
+.apps:hover {
+    cursor: pointer;
+}
+
+.icons {
+    width: 26px;
+}
+
+/* The End Of The Footer */

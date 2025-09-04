@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* all about the login section  */
+.login-input{
+  align-items: center;
+  padding: 50px;
+  background-color: rgba(0, 132, 255, 0.582);
+  margin: 20px;
+  width: 627px;
+  height: 820px;
+  border-radius: 92px;
+  margin-left: 100px;
+}
+.form-action{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background-color: #fff;
+    margin: 20px;
+}
+/* all about the login button */
+.login-button{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+button{
+    background-color: #c33939;
+    color: white;
+    font-size: 15px;
+    height: 40px;
+    width: 100px;
+    margin: 20px;
+    margin-right: 175px;
+    border: 10px;
+    border-radius: 10px;
+}
+.remember-me{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+    /* all about the login section */
+.forgot-password{
+    color: blue;
+    font-size: 18px;
+    text-decoration: none;
+
+}
+.login-input h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+  }
+  
+ .login-input p {
+    margin-bottom: 20px;
+    font-style: oblique;
+  }
+  form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 0px solid #ddd;
+    border-radius: 5px;
+        color: #333;
+    
+}

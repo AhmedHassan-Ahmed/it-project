@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+    /* <!-- "all about header" --> */
+header{
+    background-color: black;
+    width: 1170px;
+    height: 20px;
+    color: white;
+    font: small-caption;
+}
+    /* all about the header text */
+.P1{
+    text-align: center;
+    font-size: 10px;
+    color: #eee;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 10px;
+}
+    /* all about the link in header */
+.sn{
+    color: white;
+    font-size: 10px;
+}
+    /* all about the select in header */
+.lang{
+    color: white;
+    font-size: 10px;
+    font-size: 10px;
+    background: none;
+    border: none;
+    font: small-caption;
+    right: 60px;
+    top: 1px;
+    font-size: 10px;
+    position: absolute;
+}
+option{
+    background-color: black;
+}
+    /* all about the nav bar */
+nav{
+    background-color: white;
+    width: 1170px;
+    height: 50px;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.search-bar input{
+    font-size: x-small;
+}
+    /* all about the logo in nav bar */
+    
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #fff;
+  }
+  
+  .logo {
+    font-size: 15px;
+    font-weight: bold;
+    color: #000;
+
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 10px;
+
+  }
+  
+  .search-bar input {
+    padding: 5px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  image{
+    width: 500px;
+    height: 400px;
+  }
+.div-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background-color: #fff;
+    margin: 20px;
+    width: 450px;
+    height: 250px;
+
+}
+    /* all about the login section */

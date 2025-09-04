@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+    /* <!-- "all about header" --> */
+.container{
+    justify-content: center;
+    align-items: center;
+}
+    /* all about the header text */
+header{
+    background-color: black;
+    width: 1170px;
+    height: 20px;
+    color: #333;
+    font: small-caption;
+    position: relative;
+}
+.top {
+    width: 100%;
+    height: 25px;
+}
+    /* all about the header text */
+.P1{
+    text-align: center;
+    font-size: 10px;
+    color: #eee;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 10px;
+    height: 25px;
+}
+    /* all about the link in header */
+.sn{
+    color: white;
+    font-size: 10px;
+}
+    /* all about the select in header */
+.lang{
+    color: white;
+    font-size: 10px;
+    background: none;
+    border: none;
+    font: small-caption;
+    right: 60px;
+    top: 1px;
+    font-size: 10px;
+    position: absolute;
+}
+option{
+    background-color: black;
+}
+    /* all about the nav bar */
+nav{
+  display: flex;
+      justify-content: space-around;
+      align-items: center;
+      height: 10vh;
+      width: 100%;
+       background-color: #fff;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.search-bar input{
+    font-size: x-small;
+}
+    /* all about the logo in nav bar */
+    
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #fff;
+  }
+  
+  .logo {
+    font-size: 15px;
+    font-weight: bold;
+    color: #000;
+
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 10px;
+
+  }
+  
+  .search-bar input {
+    padding: 5px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+    /* all about the main section */
+  .login-section {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 50px;
+    background-color: #fff;
+    margin: 20px;
+    padding-left: 0px;
+    margin-left: 0px;
+    border-left: 0px;
+  }
+/* the picture */
+.divim{
+    display: flex;
+    justify-items: flex-start;
+    justify-self: flex-start;
+    justify-content: flex-start;
+
+}
+
+.ph{
+    height: 600px;
+    width: 650px;
+    bottom: 20px;
+    margin-top: 70px;
+}
+/* all about the login section  */
+.login-input{
+    align-items: center;
+    padding: 50px;
+    background-color: #fff;
+    margin: 20px;
+    margin-left: 100px;
+}
+.form-action{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background-color: #fff;
+    margin: 20px;
+}
+/* all about the login button */
+.login-button{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+button{
+    background-color: #c33939;
+    color: white;
+    font-size: 15px;
+    height: 40px;
+    width: 100px;
+    margin: 20px;
+    margin-right: 175px;
+    border: 10px;
+    border-radius: 10px;
+}
+.remember-me{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+    /* all about the login section */
+.forgot-password{
+    color: #c33939;
+    font-size: 18px;
+    text-decoration: none;
+
+}
+.login-input h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+  }
+  
+ .login-input p {
+    margin-bottom: 20px;
+    font-style: oblique;
+  }
+  form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 0px solid #ddd;
+    border-radius: 5px;
+        color: #333;
+    
+}
+    /* all about the footer ! */
+
+    footer {
+        background-color: #000;
+        color: #fff;
+        padding: 50px 20px;
+      }
+      
+      .footer-content {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      
+      .footer-section h3 {
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+      .footer-section li {
+        list-style: none;
+        margin-bottom: 5px;
+      }
+      
+      .footer-section h4 {
+        font-size: 16px;
+        margin-bottom: 10px;
+      }
+      
+      .footer-section p, .footer-section a {
+        color: #ccc;
+        margin-bottom: 5px;
+        text-decoration: none;
+      }
+      
+      .footer-section input {
+        padding: 10px;
+        width: 200px;
+        border: none;
+        border-radius: 5px;
+        background: none;
+        color: #eee;
+      }
+      
+      .app-links {
+        display: flex;
+        gap: 10px;
+      }
+      
+      .app-links img {
+        width: 100px;
+      }
+      
+      .social-icons {
+        display: flex;
+        gap: 10px;
+        margin-top: 10px;
+      }
+      
+      .social-icons img {
+        width: 50px;
+      }
+      
+      .footer-bottom {
+        text-align: center;
+        margin-top: 20px;
+        color: #666;
+      }

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exclusive</title>
+    <link rel="stylesheet" href="CSS/IT.Css">
+    
+</head>
+<body>
+
+    <!-- The Start Of The Header -->
+
+    <header>
+        <nav>
+            <strong>Exclusive</strong>
+            <ul>
+                <li><a href="../project/index.html">Home</a></li>
+                <li><a href="../contact/index.html">Contact</a></li>
+                <li><a href="../about/index.html">About</a></li>
+                <li><a href="../Ahmed Abdullatif/project_2.html">Sign Up</a></li>
+            </ul>
+            <div search-bar>
+                <input type="search" placeholder="What are you looking for ?">
+            </div>
+            <div class="icon">
+                <img src="IT Images/Wishlist.png" alt="">
+                <img src="IT Images/Cart1.png" alt="">
+                <img src="IT Images/user.png" alt="">
+            </div>
+        </nav>
+    </header>
+
+    <!-- The End Of The Header -->
+
+    <section>
+        <div class="title"><span class="s">Home /</span> Cart</div>
+
+        <!-- The Start Of The Table -->
+        <table>
+            <thead>
+                <tr>
+                    <td >Product</td>
+                    <td >Price</td>
+                    <td >Quantity</td>
+                    <td >Subtotal</td>
+                </tr>
+            </thead>
+            <tr>
+                <td class="image">
+                    <div class="product-info">
+                        <img class="product-img" src="IT Images/download.jpg" alt="">
+                        <div>LCD Monitor</div>
+                    </div>
+                </td>
+                <td >$650</td>
+                <td  >
+                    <select class="quantity-select">
+                        <option selected>01</option>
+                        <option >02</option>
+                        <option >03</option>
+                        <option >04</option>
+                        <option >05</option>
+                        <option >06</option>
+                        <option >07</option>
+                        <option >08</option>
+                        <option >08</option>
+                        <option >10</option>
+                    </select>
+                </td>
+                <td >$650</td>
+            </tr>
+            <tr>
+                <td class="image">
+                    <div class="product-info">
+                        <img class="product-img" src="IT Images/Files.webp" alt="">
+                        <div>H1 Gamepad</div>
+                    </div>
+                </td> 
+                <td >$550</td>
+                <td >
+                    <select class="quantity-select">
+                        <option >01</option>
+                        <option selected>02</option>
+                        <option >03</option>
+                        <option >04</option>
+                        <option >05</option>
+                        <option >06</option>
+                        <option >07</option>
+                        <option >08</option>
+                        <option >08</option>
+                        <option >10</option>
+                    </select>
+                </td>
+                <td>$1100</td>
+            </tr>
+        </table>
+
+        <!-- The End Of The Table -->
+
+         <!--The Start Of Buttons & Cart -->
+            <div class="actions">
+                <a href="../project/index.html"><button>Return To Shop</button></a>
+                <a href="../content (Copy)/content.html"><button>Update Cart</button></a>
+            </div>
+            <div class="coupon">
+                <input type="text" placeholder="coupon Code">
+                <button>Apply Coupon</button>
+                <button class="bot" onclick="cart_total ()">Showing The Cart Total</button>
+            </div>
+
+
+        <div class="cart-total" id="total" >
+            <h3>Cart Total</h3>
+            <p>Subtotal : <span>$1750</span></p>
+            <p>Shipping : <span>Free</span></p>
+            <p class="total">Total : <span>$1750</span></p>
+          <a href="../pay type/index.html"><button class="checkout-btn" >Procees To Checkout</button></a>
+        </div>
+
+        <!-- The End Of Buttons & Cart -->
+
+    </section>
+    <footer>
+        <div>
+            <h3>Exclusive</h3>
+            <p>Subscribe</p>
+            <p>Get 10% Off To Your First Order</p>
+            <input type="email" placeholder="Enter Your E-mail">
+        </div>
+        <div class="Support">
+            <h4>Support</h4>
+            <p>
+                111 Bijoy sarani, Dhaka,<br>
+                DH 1515, Banglsdesh.
+            </p>
+            <p>exclusive@gmail.com</p>
+            <p>+88015-88888-9999</p>
+        </div>
+        <div>
+            <h4>Account</h4>
+            <a href="#">My Account</a>
+            <a href="#"> Login / Register</a>
+            <a href="#">Cart</a>
+            <a href="#">Wishlist</a>
+            <a href="#">Shop</a>
+        </div>
+        <div>
+            <h4>Quick Link</h4>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms Of Use</a>
+            <a href="#">FAQ</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="footer-section">
+            <div class="offers">
+                <h4>Download App</h4>
+                <p>Save $3 With App New User Only</p>
+            </div>
+            <div class="sub-section">
+                <div >
+                    <img class="QR-Code" src="qr code.png" alt="">
+                </div>
+                <div>
+                    <img class="apps" src="googleplay.png" alt="Google Play">
+                    <img class="apps" src="appstore.png" alt="App Store">
+                </div>
+            </div>
+                <img class="icons" src="facebook.png" alt="Face Book">
+                <img class="icons" src="twiter.png" alt="Twiter">
+                <img class="icons" src="instgram.png" alt="Instgram">
+                <img class="icons" src="linked.png" alt="linked">
+           </div>
+    </footer>
+    <script src="Java Script/main.JS"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+.start{
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+    z-index: 1;
+    color: aquamarine;
+}
+.middle{
+
+    background-color: #e0e0e0;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+    z-index: 1;
+    color: chocolate;
+}
+.end {
+
+    background-color: #d0d0d0;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+    z-index: 1;
+    color: dodgerblue;
+}
